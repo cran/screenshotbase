@@ -1,0 +1,4 @@
+export(screenshotbase_status)
+export(screenshotbase_take)
+export(set_api_key)
+

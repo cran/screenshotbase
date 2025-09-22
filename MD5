@@ -1,0 +1,11 @@
+77a8e61179bfed6de640158ee3a7b00d *DESCRIPTION
+32884d1a92e8996fa3e0c205d79c1637 *LICENSE
+3e26c942dd55cae50b857e88a5beb31e *NAMESPACE
+57f2cc6b4328fe38c91a690c9939db41 *R/auth.R
+30dcd28b61af8f11eee2b8818bec539f *R/endpoints.R
+ae53829b74119346c008897b1aef1db8 *R/screenshotbase.R
+907f53b5d82c96bbebd33ed5d5801ba8 *man/screenshotbase_status.Rd
+04b6b43c962e0359089aa6d740f5c65c *man/screenshotbase_take.Rd
+23b40182db024a8d3ab6b9e93a703736 *man/set_api_key.Rd
+5b41f3a79844bb6dac34ee189065dbe4 *tests/testthat.R
+b141c1c2ac066609bcf5f180c0c35159 *tests/testthat/test-endpoints.R
